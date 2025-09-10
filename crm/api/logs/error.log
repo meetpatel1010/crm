@@ -1,0 +1,73 @@
+2025-08-25 11:25:44 - Permission denied: User 35 lacks delete permission for leads
+2025-08-25 11:25:44 - Permission denied: User sallubhai (ID: 35) attempted to delete leads without permission
+2025-08-25 11:25:52 - Permission denied: User 35 lacks delete permission for accounts
+2025-08-25 11:25:52 - Permission denied: User sallubhai (ID: 35) attempted to delete accounts without permission
+2025-08-25 11:26:27 - Permission check failed: No permissions found for user 35 on module opportunities
+2025-08-25 11:26:27 - Permission denied: User sallubhai (ID: 35) attempted to view opportunities without permission
+2025-08-25 11:26:32 - Permission check failed: No permissions found for user 35 on module opportunities
+2025-08-25 11:26:32 - Permission denied: User sallubhai (ID: 35) attempted to view opportunities without permission
+2025-08-25 11:26:33 - Permission check failed: No permissions found for user 35 on module opportunities
+2025-08-25 11:26:33 - Permission denied: User sallubhai (ID: 35) attempted to view opportunities without permission
+2025-08-25 11:26:39 - Permission check failed: No permissions found for user 35 on module opportunities
+2025-08-25 11:26:39 - Permission denied: User sallubhai (ID: 35) attempted to delete opportunities without permission
+2025-08-26 06:06:12 - Leads API PUT Error: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'assigned_to' at row 1
+2025-08-26 06:06:17 - Leads API PUT Error: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'assigned_to' at row 1
+2025-08-26 07:34:48 - Leads API PUT Error: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'assigned_to' at row 1
+2025-08-26 07:34:55 - Leads API PUT Error: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'assigned_to' at row 1
+2025-08-26 07:36:06 - Leads API PUT Error: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'assigned_to' at row 1
+2025-08-26 07:47:38 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-08-26 07:47:52 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-08-26 07:51:06 - Permission denied: User 35 lacks edit permission for opportunities
+2025-08-26 07:51:06 - Permission denied: User sallubhai (ID: 35) attempted to edit opportunities without permission
+2025-08-26 07:52:00 - Leads API PUT Error: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'assigned_to' at row 1
+2025-08-26 07:53:09 - Permission denied: User 37 lacks delete permission for activities
+2025-08-26 07:53:09 - Permission denied: User dhruvi1 (ID: 37) attempted to delete activities without permission
+2025-08-26 09:17:28 - Leads API PUT Error: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'assigned_to' at row 1
+2025-08-26 10:52:21 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-08-26 11:05:37 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-08-26 11:05:45 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-08-26 11:18:01 - Campaigns API PUT Error: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect date value: '' for column 'end_date' at row 1
+2025-08-26 11:18:07 - Campaigns API PUT Error: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect date value: '' for column 'end_date' at row 1
+2025-08-27 05:32:43 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-08-27 05:32:57 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-08-27 05:33:08 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-08-27 05:33:16 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-08-27 10:51:06 - Opportunities API PUT Error: SQLSTATE[22003]: Numeric value out of range: 1264 Out of range value for column 'amount' at row 1
+2025-08-28 06:21:48 - Permission denied: User 35 lacks delete permission for reports
+2025-08-28 06:21:48 - Permission denied: User sallubhai (ID: 35) attempted to delete reports without permission
+2025-08-28 06:21:54 - Permission denied: User 35 lacks edit permission for reports
+2025-08-28 06:21:54 - Permission denied: User sallubhai (ID: 35) attempted to edit reports without permission
+2025-08-28 07:20:33 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-08-28 07:20:40 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-08-28 07:47:38 - Permission denied: User 35 lacks delete permission for opportunities
+2025-08-28 07:47:38 - Permission denied: User sallubhai (ID: 35) attempted to delete opportunities without permission
+2025-09-01 12:15:02 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-08 06:15:50 - Campaigns API POST Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 06:16:08 - Campaigns API PUT Error: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect date value: '' for column 'end_date' at row 1
+2025-09-08 06:16:12 - Campaigns API PUT Error: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect date value: '' for column 'end_date' at row 1
+2025-09-08 06:16:14 - Campaigns API PUT Error: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect date value: '' for column 'end_date' at row 1
+2025-09-08 06:16:29 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 06:16:48 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 06:16:52 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 06:16:52 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 06:16:52 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 06:16:53 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 06:16:53 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 06:16:53 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-08 09:44:45 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-09 07:04:19 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-09 07:04:34 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-09 07:04:40 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-09 07:04:51 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-09 07:04:55 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-09 07:04:59 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-10 05:42:18 - Campaigns API PUT Error: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1
+2025-09-10 05:53:03 - Accounts API POST Error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-10 05:53:33 - Accounts API PUT Error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-10 05:53:55 - Accounts API PUT Error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-10 05:55:24 - Accounts API PUT Error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-10 05:56:46 - Accounts API POST Error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-10 06:21:50 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-10 06:22:09 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-10 06:22:57 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
+2025-09-10 06:23:07 - Activity logging failed: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`crm_system`.`activities`, CONSTRAINT `activities_ibfk_1` FOREIGN KEY (`contact_id`) REFERENCES `contacts` (`id`) ON DELETE CASCADE)
